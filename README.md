@@ -1,5 +1,7 @@
 # Fiw Graves
 
+**Download:** [Modrinth](https://modrinth.com/mod/fiw-graves) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-graves)
+
 *A place for your things when you're gone.*
 
 When you die, your items and XP settle into a grave: a floating head, a few lines of
