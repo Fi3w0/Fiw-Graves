@@ -15,7 +15,7 @@ Install Fabric API on Fabric. Forge and NeoForge need no additional required mod
 
 ---
 
-![Head](https://cdn.modrinth.com/data/ueQBZEGo/images/4943afb4ec7a9b06e1f38435f4e4707e92ced03a.png)
+![Head](https://raw.githubusercontent.com/Fi3w0/Fiw-Graves/main/.github/media/head.png)
 
 ---
 

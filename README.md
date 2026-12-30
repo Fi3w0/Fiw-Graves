@@ -1,6 +1,6 @@
 # Fiw Graves
 
-**Download:** [Modrinth](https://modrinth.com/mod/fiw-graves) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-graves)
+**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-graves)
 
 *A place for your things when you're gone.*
 
@@ -109,6 +109,5 @@ and repeated saves/restarts. Node 22+ is required; `installPlayerTestTools` inst
 dependencies. These are development tools, never runtime mod dependencies.
 
 GitHub Actions builds and tests every target. A successful push to `main` with a new root
-`version` automatically publishes all twelve jars to GitHub and Modrinth and syncs the store
-page. The tag workflow remains a recovery path. Keep the matching changelog section in the
+`version` automatically publishes all twelve jars to GitHub and CurseForge. The tag workflow remains a recovery path. Keep the matching changelog section in the
 same commit as a version bump. Logs and save snapshots are retained under `build/smoke/`.
